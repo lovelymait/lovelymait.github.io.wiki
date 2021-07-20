@@ -1,10 +1,5 @@
-Welcome to the lovelymait.github.io wiki!
-
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>HTML & CSS Pertemuan 2</title>
-	</head>
 <body>
 
 <h2>Profil Biodata Diri</h2>
